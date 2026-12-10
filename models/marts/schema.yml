@@ -1,0 +1,10 @@
+version: 2
+models:
+  - name: fct_order_lines
+    description: One row per order line, cleaned.
+    columns: [{name: line_id, tests: [unique, not_null]}]
+  - name: dim_customer
+    columns: [{name: customer_id, tests: [unique, not_null]}]
+  - name: rpt_monthly_sales
+    description: Rebuild of the legacy monthly sales report. Reconciled to legacy_monthly_report by singular tests.
+    columns: [{name: total_sales, tests: [not_null]}]

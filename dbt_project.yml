@@ -1,0 +1,11 @@
+name: legacy_migration
+version: "1.0.0"
+config-version: 2
+profile: legacy_migration
+seeds:
+  legacy_migration:
+    +schema: legacy
+models:
+  legacy_migration:
+    staging: {+materialized: view, +schema: staging}
+    marts:   {+materialized: table, +schema: marts}

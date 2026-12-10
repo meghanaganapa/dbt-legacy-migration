@@ -1,0 +1,18 @@
+legacy_migration:
+  target: dev
+  outputs:
+    dev:            # runs locally, no account needed
+      type: duckdb
+      path: legacy_migration.duckdb
+      threads: 4
+    # Optional: only after you have a Snowflake trial account and have tested it yourself
+    # snowflake:
+    #   type: snowflake
+    #   account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+    #   user: "{{ env_var('SNOWFLAKE_USER') }}"
+    #   password: "{{ env_var('SNOWFLAKE_PASSWORD') }}"
+    #   role: TRANSFORMER
+    #   database: ANALYTICS
+    #   warehouse: TRANSFORMING
+    #   schema: dbt_dev
+    #   threads: 4

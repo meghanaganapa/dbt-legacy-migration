@@ -1,0 +1,26 @@
+product_id,product_name,category,unit_price
+1,Product 1,Hardware,434.58
+2,Product 2,Software,146.21
+3,Product 3,Services,418.71
+4,Product 4,Hardware,191.39
+5,Product 5,Hardware,338.39
+6,Product 6,Services,468.96
+7,Product 7,Services,44.99
+8,Product 8,Services,93.86
+9,Product 9,Services,129.96
+10,Product 10,Software,195.93
+11,Product 11,Services,347.2
+12,Product 12,Hardware,345.46
+13,Product 13,Hardware,122.23
+14,Product 14,Hardware,404.47
+15,Product 15,Software,141.19
+16,Product 16,Hardware,457.44
+17,Product 17,Services,439.42
+18,Product 18,Software,114.19
+19,Product 19,Software,203.86
+20,Product 20,Services,234.84
+21,Product 21,Software,78.42
+22,Product 22,Services,285.07
+23,Product 23,Software,376.04
+24,Product 24,Software,449.93
+25,Product 25,Software,187.38
